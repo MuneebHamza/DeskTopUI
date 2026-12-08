@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\CC\\source\\repos\\ToyShopApplication\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|c:\\users\\cc\\source\\repos\\toyshopapplication\\toyshopapplication\\storeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|solutionrelative:toyshopapplication\\storeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|C:\\Users\\CC\\source\\repos\\ToyShopApplication\\toyshopapplication\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|solutionrelative:toyshopapplication\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|c:\\users\\cc\\source\\repos\\toyshopapplication\\toyshopapplication\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|solutionrelative:toyshopapplication\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|c:\\users\\cc\\source\\repos\\toyshopapplication\\toyshopapplication\\storeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|solutionrelative:toyshopapplication\\storeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|c:\\users\\cc\\source\\repos\\toyshopapplication\\toyshopapplication\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,10 +21,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|c:\\users\\cc\\source\\repos\\toyshopapplication\\toyshopapplication\\welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|solutionrelative:toyshopapplication\\welcomeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|C:\\Users\\CC\\source\\repos\\ToyShopApplication\\toyshopapplication\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|solutionrelative:toyshopapplication\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6035FE15-E76A-7FF7-A1CC-882A899F4BB9}|ToyShopApplication\\ToyShopApplication.csproj|C:\\Users\\CC\\source\\repos\\ToyShopApplication\\toyshopapplication\\storeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -62,24 +62,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "StoreForm.cs",
               "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\ToyShopApplication\\ToyShopApplication\\StoreForm.cs",
               "RelativeDocumentMoniker": "ToyShopApplication\\StoreForm.cs",
               "ToolTip": "C:\\Users\\CC\\source\\repos\\ToyShopApplication\\ToyShopApplication\\StoreForm.cs",
               "RelativeToolTip": "ToyShopApplication\\StoreForm.cs",
-              "ViewState": "AgIAAFABAAAAAAAAAAAAAGIBAAA5AAAAAAAAAA==",
+              "ViewState": "AgIAAFABAAAAAAAAAAAAAFUBAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T08:17:25.794Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "LoginForm.cs",
               "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\ToyShopApplication\\ToyShopApplication\\LoginForm.cs",
               "RelativeDocumentMoniker": "ToyShopApplication\\LoginForm.cs",
@@ -105,18 +105,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "AdminForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\ToyShopApplication\\ToyShopApplication\\AdminForm.cs",
               "RelativeDocumentMoniker": "ToyShopApplication\\AdminForm.cs",
               "ToolTip": "C:\\Users\\CC\\source\\repos\\ToyShopApplication\\ToyShopApplication\\AdminForm.cs [Design]",
               "RelativeToolTip": "ToyShopApplication\\AdminForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T18:39:59.182Z"
+              "WhenOpened": "2026-12-05T18:39:59.182Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "WelcomeForm.cs",
               "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\ToyShopApplication\\ToyShopApplication\\WelcomeForm.cs",
               "RelativeDocumentMoniker": "ToyShopApplication\\WelcomeForm.cs",
